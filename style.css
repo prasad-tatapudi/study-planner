@@ -1,0 +1,122 @@
+.actions{ display:flex; gap:8px; margin-top:10px; }
+
+.btn{
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: transform var(--transition), box-shadow var(--transition), opacity var(--transition);
+}
+
+/* Button Variants */
+.btn.primary{
+  background: linear-gradient(135deg, var(--accent-1), var(--accent-2));
+  color: #022;
+}
+
+.btn.secondary{
+  background: transparent;
+  border: 1px solid var(--glass-border);
+  color: var(--text);
+}
+
+.btn.danger{
+  background: var(--danger);
+  color: white;
+}
+
+/* Hover Effects */
+.btn:hover{
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+}
+
+.btn:active{
+  transform: scale(0.96);
+}
+
+/* -------- Right Panel / List -------- */
+.list-card{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+
+/* Item Card */
+.item{
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  padding: 12px;
+  border-radius: 12px;
+  transition: transform var(--transition), background var(--transition);
+  position: relative;
+}
+
+.item:hover{
+  transform: translateY(-3px);
+  background: rgba(255,255,255,0.06);
+}
+
+/* Title */
+.item h3{
+  font-size: 1rem;
+  margin-bottom: 4px;
+}
+
+/* Meta Info */
+.item .meta{
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+/* Description */
+.item p{
+  font-size: 0.9rem;
+  color: var(--text);
+}
+
+/* Priority Badge */
+.badge{
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 0.7rem;
+  padding: 4px 8px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.badge.low{ background: #1e293b; color: #93c5fd; }
+.badge.medium{ background: #3f3f46; color: #facc15; }
+.badge.high{ background: #3f1d1d; color: #f87171; }
+
+/* -------- Empty State -------- */
+.empty{
+  text-align:center;
+  padding: 20px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/* -------- Responsive -------- */
+@media (max-width: 900px){
+  main{
+    grid-template-columns: 1fr;
+  }
+}
+
+/* -------- Scrollbar -------- */
+::-webkit-scrollbar{
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb{
+  background: rgba(255,255,255,0.1);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+  background: rgba(255,255,255,0.2);
+}
